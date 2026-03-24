@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício 3</title>
+</head>
+<body>
+
+  <h2>Entrada no Santuário</h2>
+  <button onclick="verificarAcesso()">Entrar</button>
+
+  <script>
+    function verificarAcesso() {
+      // 1. Capturar entrada
+      let nome = prompt("Qual é o seu nome de Cavaleiro?");
+
+      // 2. Operador ternário
+      let acesso = nome ? "Permitido" : "Negado";
+
+      // 3. Exibir resultado
+      alert("Acesso: " + acesso);
+    }
+  </script>
+
+</body>
+</html>
